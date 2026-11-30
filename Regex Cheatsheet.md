@@ -1,7 +1,5 @@
 # Regex Cheatsheet
 
-Nov 29, 2026 · @chirag
-
 ## Building blocks
 
 In Python, start with `import re` and write patterns as raw strings: `r"..."`.
